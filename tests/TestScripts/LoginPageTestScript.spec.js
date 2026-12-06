@@ -31,5 +31,5 @@ test.describe('Login Test',()=>{
         await expect(page).toHaveURL("https://www.saucedemo.com/checkout-complete.html");
         await page.waitForTimeout(2000);
         await loginActionRef.closebrowser();
-    })
-})
+    });
+});
