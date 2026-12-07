@@ -1,5 +1,5 @@
 const{ test,expect } = require('@playwright/test');
-const{ LoginAction } =  require('../PageActions/LoginPageAction.spec.js'); 
+const{ LoginAction } =  require('../PageActions/LoginPageAction.js'); 
 
 test.use({
     video: 'on',
