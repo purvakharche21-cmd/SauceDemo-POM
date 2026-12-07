@@ -1,4 +1,4 @@
-import { BaseClass } from "../BaseLibrary/BaseClass.spec";
+import { BaseClass } from "../BaseLibrary/BaseClass.spec.js";
 
 export class LoginPage extends BaseClass {
   constructor(page, expect) {
